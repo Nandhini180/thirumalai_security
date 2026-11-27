@@ -462,28 +462,18 @@
     position:relative;border:1px solid var(--line);background:var(--charcoal);
     width:100%;height:440px;overflow:hidden;margin-bottom:40px;
   }
-  .map-block iframe{width:100%;height:100%;border:0;filter:grayscale(0.55) contrast(1.05) brightness(0.85);}
+  .map-block iframe{width:100%;height:100%;border:0;filter:grayscale(0.15) contrast(1.02) brightness(0.98);}
   .map-address-label{
     position:absolute;left:18px;top:18px;z-index:2;
-    width:min(430px,calc(100% - 36px));
-    display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:flex-start;
-    background:rgba(244,244,241,0.94);border:1px solid rgba(0,0,0,0.12);
-    color:#1d1d1d;padding:14px 15px;box-shadow:0 12px 28px rgba(0,0,0,0.24);
+    width:min(440px,calc(100% - 36px));
+    background:#fff;border-radius:2px;border:1px solid rgba(0,0,0,0.1);
+    color:#202124;padding:20px 24px;box-shadow:0 2px 8px rgba(0,0,0,0.26);
     transition:transform .3s var(--ease), box-shadow .3s var(--ease);
   }
-  .map-address-label:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,0,0,0.3);}
-  .map-address-label svg{width:21px;height:21px;stroke:var(--gold);fill:none;stroke-width:2;margin-top:2px;flex-shrink:0;}
-  .map-address-label strong{display:block;font-family:'Oswald',sans-serif;font-size:16px;letter-spacing:0.02em;text-transform:uppercase;color:#050505;margin-bottom:5px;}
-  .map-address-label span{display:block;font-size:13px;line-height:1.42;color:#343434;}
-  .map-open-pill{
-    position:absolute;right:18px;bottom:18px;z-index:2;
-    display:flex;align-items:center;gap:9px;
-    background:rgba(10,10,10,0.92);border:1px solid var(--line);
-    padding:11px 18px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold-light);
-    transition:border-color .3s, background .3s, transform .3s;
-  }
-  .map-open-pill:hover{border-color:var(--gold);background:rgba(10,10,10,0.98);transform:translateY(-2px);}
-  .map-open-pill svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:1.8;}
+  .map-address-label:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(0,0,0,0.28);}
+  .map-address-label strong{display:block;font-family:'Inter',sans-serif;font-size:20px;font-weight:600;letter-spacing:0;text-transform:none;color:#202124;margin-bottom:8px;}
+  .map-address-label span{display:block;font-size:16px;line-height:1.5;color:#5f6368;}
+  .map-address-label .map-open-text{margin-top:13px;color:#1a73e8;font-weight:600;}
 
   .foot-bottom{padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;color:var(--muted);font-size:12px;}
   .foot-social{display:flex;gap:12px;}
@@ -561,10 +551,9 @@
     #wa-float svg{width:26px;height:26px;}
     #to-top{right:16px;bottom:80px;width:42px;height:42px;}
     .map-block{height:300px;}
-    .map-address-label{left:12px;top:12px;width:calc(100% - 24px);padding:12px;}
-    .map-address-label strong{font-size:14px;}
-    .map-address-label span{font-size:12px;}
-    .map-open-pill{right:12px;bottom:12px;padding:9px 14px;font-size:10.5px;}
+    .map-address-label{left:12px;top:12px;width:calc(100% - 24px);padding:16px 18px;}
+    .map-address-label strong{font-size:17px;}
+    .map-address-label span{font-size:14px;}
   }
 
   /* mobile nav panel */
@@ -885,7 +874,7 @@
           <div class="foot-brand-name">Thirumalai<br>Security Service<small>Professional Security &amp; Manpower Since 2016</small></div>
         </div>
         <div class="foot-contact-list">
-          <a href="https://share.google/4lwTJEn7QedfZEFVI" target="_blank" rel="noopener">
+          <a href="https://share.google/I5QsH7hsIPkrKTV1l" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
             <span>Plot No. 15, Door No. 97/102, Kamaraj Colony, Ellayamudali Street, Korukkupet, Chennai – 600021</span>
           </a>
@@ -896,16 +885,10 @@
     </div>
     <div class="map-block reveal">
       <iframe src="https://www.google.com/maps?q=Srinivasa+Clinic%2C+47CJ%2BHM3&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Thirumalai Security Service location map"></iframe>
-      <a class="map-address-label" href="https://share.google/4lwTJEn7QedfZEFVI" target="_blank" rel="noopener" aria-label="Open the Thirumalai Security Service location in Google Maps">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-        <span>
-          <strong>Thirumalai Security Service</strong>
-          <span>Tap to open directions in Google Maps</span>
-        </span>
-      </a>
-      <a class="map-open-pill" href="https://share.google/4lwTJEn7QedfZEFVI" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-        Open in Google Maps
+      <a class="map-address-label" href="https://share.google/I5QsH7hsIPkrKTV1l" target="_blank" rel="noopener" aria-label="Open the Thirumalai Security Service location in Google Maps">
+        <strong>Thirumalai Security Service</strong>
+        <span>Plot No. 15, Door No. 97/102, Kamaraj Colony, Ellayamudali Street, Korukkupet, Chennai - 600021</span>
+        <span class="map-open-text">Open in Maps</span>
       </a>
     </div>
     <div class="foot-bottom">
